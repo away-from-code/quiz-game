@@ -34,11 +34,11 @@ export class MenuScene extends Phaser.Scene {
     }
 
     // Title with shadow
-    this.add.text(width / 2 + 3, 143, '🏥 보험 퀴즈 게임', {
+    this.add.text(width / 2 + 3, 143, '🏥 퀴즈 퀴즈!', {
       fontSize: '52px', color: '#000000', fontStyle: 'bold', fontFamily: FONT,
     }).setOrigin(0.5).setAlpha(0.3);
 
-    const title = this.add.text(width / 2, 140, '🏥 보험 퀴즈 게임', {
+    const title = this.add.text(width / 2, 140, '🏥 퀴즈 퀴즈!', {
       fontSize: '52px', color: '#ffffff', fontStyle: 'bold', fontFamily: FONT,
     }).setOrigin(0.5);
 
